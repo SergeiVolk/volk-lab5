@@ -211,4 +211,4 @@ git log --oneline --graph --all
 
 ## Ссылка на репозиторий
 
-<!-- вставьте URL: https://github.com/<user>/<repo> -->
+https://github.com/SergeiVolk/volk-lab5
